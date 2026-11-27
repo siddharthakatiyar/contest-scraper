@@ -40,13 +40,4 @@ DESCRIPTION:https://codeforces.com/contest/2286\nType: ICPC
 URL:https://codeforces.com/contest/2286
 DTSTAMP:20261201T143000Z
 END:VEVENT
-BEGIN:VEVENT
-UID:cf-2292@contest-scraper
-SUMMARY:Codeforces: Codeforces Round 1138 (Div. 3)
-DTSTART:20261127T143500Z
-DTEND:20261127T165000Z
-DESCRIPTION:https://codeforces.com/contest/2292\nType: ICPC
-URL:https://codeforces.com/contest/2292
-DTSTAMP:20261127T143500Z
-END:VEVENT
 END:VCALENDAR
