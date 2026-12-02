@@ -40,13 +40,4 @@ DESCRIPTION:https://codeforces.com/contest/2294\nType: CF
 URL:https://codeforces.com/contest/2294
 DTSTAMP:20261205T143500Z
 END:VEVENT
-BEGIN:VEVENT
-UID:cf-2286@contest-scraper
-SUMMARY:Codeforces: Kotlin Heroes: Practice 15
-DTSTART:20261201T143000Z
-DTEND:20261208T143000Z
-DESCRIPTION:https://codeforces.com/contest/2286\nType: ICPC
-URL:https://codeforces.com/contest/2286
-DTSTAMP:20261201T143000Z
-END:VEVENT
 END:VCALENDAR
