@@ -14,6 +14,15 @@ URL:https://codeforces.com/contest/2293
 DTSTAMP:20261214T143500Z
 END:VEVENT
 BEGIN:VEVENT
+UID:cf-2296@contest-scraper
+SUMMARY:Codeforces: 2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)
+DTSTART:20261213T080500Z
+DTEND:20261213T130500Z
+DESCRIPTION:https://codeforces.com/contest/2296\nType: ICPC
+URL:https://codeforces.com/contest/2296
+DTSTAMP:20261213T080500Z
+END:VEVENT
+BEGIN:VEVENT
 UID:cf-2295@contest-scraper
 SUMMARY:Codeforces: Codeforces Round (Div. 3)
 DTSTART:20261211T143500Z
