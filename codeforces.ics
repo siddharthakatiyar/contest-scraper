@@ -31,13 +31,4 @@ DESCRIPTION:https://codeforces.com/contest/2296\nType: ICPC
 URL:https://codeforces.com/contest/2296
 DTSTAMP:20261213T080500Z
 END:VEVENT
-BEGIN:VEVENT
-UID:cf-2295@contest-scraper
-SUMMARY:Codeforces: Codeforces Round 1140 (Div. 3)
-DTSTART:20261211T143500Z
-DTEND:20261211T165000Z
-DESCRIPTION:https://codeforces.com/contest/2295\nType: ICPC
-URL:https://codeforces.com/contest/2295
-DTSTAMP:20261211T143500Z
-END:VEVENT
 END:VCALENDAR
