@@ -5,8 +5,17 @@ X-WR-CALNAME:Competitive Programming Contests
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
+UID:cf-2298@contest-scraper
+SUMMARY:Codeforces: Codeforces Round 1142 (Div. 3)
+DTSTART:20261222T143500Z
+DTEND:20261222T165000Z
+DESCRIPTION:https://codeforces.com/contest/2298\nType: ICPC
+URL:https://codeforces.com/contest/2298
+DTSTAMP:20261222T143500Z
+END:VEVENT
+BEGIN:VEVENT
 UID:cf-2297@contest-scraper
-SUMMARY:Codeforces: Codeforces Round (Div. 2)
+SUMMARY:Codeforces: Codeforces Round 1141 (Div. 2)
 DTSTART:20261215T143500Z
 DTEND:20261215T163500Z
 DESCRIPTION:https://codeforces.com/contest/2297\nType: CF
@@ -21,14 +30,5 @@ DTEND:20261214T163500Z
 DESCRIPTION:https://codeforces.com/contest/2293\nType: ICPC
 URL:https://codeforces.com/contest/2293
 DTSTAMP:20261214T143500Z
-END:VEVENT
-BEGIN:VEVENT
-UID:cf-2296@contest-scraper
-SUMMARY:Codeforces: 2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)
-DTSTART:20261213T080500Z
-DTEND:20261213T130500Z
-DESCRIPTION:https://codeforces.com/contest/2296\nType: ICPC
-URL:https://codeforces.com/contest/2296
-DTSTAMP:20261213T080500Z
 END:VEVENT
 END:VCALENDAR
