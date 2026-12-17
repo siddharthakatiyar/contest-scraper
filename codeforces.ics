@@ -5,6 +5,24 @@ X-WR-CALNAME:Competitive Programming Contests
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
+UID:cf-2307@contest-scraper
+SUMMARY:Codeforces: Codeforces Round (Div. 2)
+DTSTART:20270107T143500Z
+DTEND:20270107T163500Z
+DESCRIPTION:https://codeforces.com/contest/2307\nType: CF
+URL:https://codeforces.com/contest/2307
+DTSTAMP:20270107T143500Z
+END:VEVENT
+BEGIN:VEVENT
+UID:cf-2306@contest-scraper
+SUMMARY:Codeforces: Hello 2027
+DTSTART:20270105T143500Z
+DTEND:20270105T173500Z
+DESCRIPTION:https://codeforces.com/contest/2306\nType: CF
+URL:https://codeforces.com/contest/2306
+DTSTAMP:20270105T143500Z
+END:VEVENT
+BEGIN:VEVENT
 UID:cf-2301@contest-scraper
 SUMMARY:Codeforces: Good Bye 2026
 DTSTART:20261229T143500Z
