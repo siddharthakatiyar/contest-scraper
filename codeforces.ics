@@ -76,13 +76,4 @@ DESCRIPTION:https://codeforces.com/contest/2304\nType: CF
 URL:https://codeforces.com/contest/2304
 DTSTAMP:20261222T143500Z
 END:VEVENT
-BEGIN:VEVENT
-UID:cf-2299@contest-scraper
-SUMMARY:Codeforces: 2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)
-DTSTART:20261220T090500Z
-DTEND:20261220T140500Z
-DESCRIPTION:https://codeforces.com/contest/2299\nType: ICPC
-URL:https://codeforces.com/contest/2299
-DTSTAMP:20261220T090500Z
-END:VEVENT
 END:VCALENDAR
