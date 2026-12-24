@@ -40,13 +40,4 @@ DESCRIPTION:https://codeforces.com/contest/2300\nType: CF
 URL:https://codeforces.com/contest/2300
 DTSTAMP:20261226T143500Z
 END:VEVENT
-BEGIN:VEVENT
-UID:cf-2305@contest-scraper
-SUMMARY:Codeforces: Codeforces Round 1143 (Div. 3)
-DTSTART:20261224T143500Z
-DTEND:20261224T170500Z
-DESCRIPTION:https://codeforces.com/contest/2305\nType: ICPC
-URL:https://codeforces.com/contest/2305
-DTSTAMP:20261224T143500Z
-END:VEVENT
 END:VCALENDAR
