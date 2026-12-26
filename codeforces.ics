@@ -31,13 +31,4 @@ DESCRIPTION:https://codeforces.com/contest/2301\nType: CF
 URL:https://codeforces.com/contest/2301
 DTSTAMP:20261229T143500Z
 END:VEVENT
-BEGIN:VEVENT
-UID:cf-2300@contest-scraper
-SUMMARY:Codeforces: Codeforces Round 1144 (Div. 2)
-DTSTART:20261226T143500Z
-DTEND:20261226T163500Z
-DESCRIPTION:https://codeforces.com/contest/2300\nType: CF
-URL:https://codeforces.com/contest/2300
-DTSTAMP:20261226T143500Z
-END:VEVENT
 END:VCALENDAR
